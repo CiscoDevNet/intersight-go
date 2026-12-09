@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **FailureReason** | Pointer to **string** | An error message for when task creation fails. | [optional] [readonly] 
 **TaskDisplayName** | Pointer to **string** | The display label of the task that is created. | [optional] [readonly] 
 **TaskName** | Pointer to **string** | The name of the task that is created. | [optional] [readonly] 
-**TaskStatus** | Pointer to **string** | Denotes the status of the task creation. * &#x60;none&#x60; - Indicates the default status * &#x60;InProgress&#x60; - Indicates that operation is in progress * &#x60;Completed&#x60; - Indicates that the operation is complete * &#x60;Failed&#x60; - Indicates that the operation has failed. Check the failureReason attribute for more details. | [optional] [readonly] [default to "none"]
+**TaskStatus** | Pointer to **string** | Denotes the status of the task creation. * &#x60;none&#x60; - Indicates the default status * &#x60;InProgress&#x60; - Indicates that operation is in progress * &#x60;Completed&#x60; - Indicates that the operation is complete. * &#x60;Failed&#x60; - Indicates that the operation has failed. Check the failureReason attribute for more details. | [optional] [readonly] [default to "none"]
 **TaskVersion** | Pointer to **int64** | The version number of the created tasks. | [optional] [readonly] 
 **TaskGenerationRequest** | Pointer to [**NullableOpenapiTaskGenerationRequestRelationship**](OpenapiTaskGenerationRequestRelationship.md) |  | [optional] 
 

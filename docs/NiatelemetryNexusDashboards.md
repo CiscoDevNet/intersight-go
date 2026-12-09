@@ -25,8 +25,10 @@ Name | Type | Description | Notes
 **IsClusterHealthy** | Pointer to **string** | Health of Nexus Dashboard cluster. | [optional] 
 **K8VisualizerAdminState** | Pointer to **string** | Feature Operation status of Kubernetes Visualizer. | [optional] [readonly] 
 **LatestVersionList** | Pointer to **[]string** |  | [optional] 
-**LiveProtectEnabledCount** | Pointer to **int64** | Count of devices with Live Protect shield status enabled. | [optional] 
+**LiveProtectEnabledCount** | Pointer to **int64** | Count of devices with Live Protect shield status enabled. | [optional] [readonly] 
+**LiveProtectEnforcedDeviceCount** | Pointer to **int64** | Count of devices where Live Protect Shield is installed. | [optional] [readonly] 
 **MulticastRouteCount** | Pointer to **int64** | Number of multicast routes on fabric. | [optional] [readonly] 
+**NativeSplunkEnabled** | Pointer to **bool** | Returns true if the Native Splunk is enabled. | [optional] [readonly] 
 **NdClusterSize** | Pointer to **int64** | Number of nodes in Nexus Dashboard cluster. | [optional] 
 **NdHealthy** | Pointer to **bool** | Health status of the Nexus Dashboard cluster. | [optional] [readonly] 
 **NdSites** | Pointer to [**[]NiatelemetrySites**](NiatelemetrySites.md) |  | [optional] 
@@ -637,6 +639,31 @@ SetLiveProtectEnabledCount sets LiveProtectEnabledCount field to given value.
 
 HasLiveProtectEnabledCount returns a boolean if a field has been set.
 
+### GetLiveProtectEnforcedDeviceCount
+
+`func (o *NiatelemetryNexusDashboards) GetLiveProtectEnforcedDeviceCount() int64`
+
+GetLiveProtectEnforcedDeviceCount returns the LiveProtectEnforcedDeviceCount field if non-nil, zero value otherwise.
+
+### GetLiveProtectEnforcedDeviceCountOk
+
+`func (o *NiatelemetryNexusDashboards) GetLiveProtectEnforcedDeviceCountOk() (*int64, bool)`
+
+GetLiveProtectEnforcedDeviceCountOk returns a tuple with the LiveProtectEnforcedDeviceCount field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLiveProtectEnforcedDeviceCount
+
+`func (o *NiatelemetryNexusDashboards) SetLiveProtectEnforcedDeviceCount(v int64)`
+
+SetLiveProtectEnforcedDeviceCount sets LiveProtectEnforcedDeviceCount field to given value.
+
+### HasLiveProtectEnforcedDeviceCount
+
+`func (o *NiatelemetryNexusDashboards) HasLiveProtectEnforcedDeviceCount() bool`
+
+HasLiveProtectEnforcedDeviceCount returns a boolean if a field has been set.
+
 ### GetMulticastRouteCount
 
 `func (o *NiatelemetryNexusDashboards) GetMulticastRouteCount() int64`
@@ -661,6 +688,31 @@ SetMulticastRouteCount sets MulticastRouteCount field to given value.
 `func (o *NiatelemetryNexusDashboards) HasMulticastRouteCount() bool`
 
 HasMulticastRouteCount returns a boolean if a field has been set.
+
+### GetNativeSplunkEnabled
+
+`func (o *NiatelemetryNexusDashboards) GetNativeSplunkEnabled() bool`
+
+GetNativeSplunkEnabled returns the NativeSplunkEnabled field if non-nil, zero value otherwise.
+
+### GetNativeSplunkEnabledOk
+
+`func (o *NiatelemetryNexusDashboards) GetNativeSplunkEnabledOk() (*bool, bool)`
+
+GetNativeSplunkEnabledOk returns a tuple with the NativeSplunkEnabled field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNativeSplunkEnabled
+
+`func (o *NiatelemetryNexusDashboards) SetNativeSplunkEnabled(v bool)`
+
+SetNativeSplunkEnabled sets NativeSplunkEnabled field to given value.
+
+### HasNativeSplunkEnabled
+
+`func (o *NiatelemetryNexusDashboards) HasNativeSplunkEnabled() bool`
+
+HasNativeSplunkEnabled returns a boolean if a field has been set.
 
 ### GetNdClusterSize
 

@@ -6,10 +6,14 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ClassId** | **string** | The fully-qualified name of the instantiated, concrete type. This property is used as a discriminator to identify the type of the payload when marshaling and unmarshaling data. | [default to "ntp.AuthNtpServer"]
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "ntp.AuthNtpServer"]
-**KeyType** | Pointer to **string** | Type of symmetric key to use for this server. * &#x60;SHA1&#x60; - Key type used by the authentication is SHA1. | [optional] [default to "SHA1"]
+**AuthScheme** | Pointer to **string** | Authentication scheme for this server. Legacy authenticated entries without this property are interpreted as SymKey. * &#x60;SymKey&#x60; - Use the Symmetric Key Authentication Scheme. * &#x60;None&#x60; - Do not use NTP Authentication. * &#x60;NTS&#x60; - Use Network Time Security with TLS certificate validation. | [optional] [default to "SymKey"]
+**CertificateType** | Pointer to **string** | Certificate source used to authenticate this server. This field is applicable only when the authentication scheme is NTS. * &#x60;TrustStore&#x60; - Use an explicitly selected CA certificate chain from the Intersight Trust Store to authenticate the Network Time Security server. | [optional] [default to "TrustStore"]
+**IsSymKeyValueSet** | Pointer to **bool** | Indicates whether the value of the &#39;symKeyValue&#39; property has been set. | [optional] [readonly] [default to false]
+**KeyType** | Pointer to **string** | Type of symmetric key to use for this server. This field is applicable only when the authentication scheme is SymKey. * &#x60;AES128&#x60; - AES-128-CMAC key type. Requires a 128-bit key represented by 32 hexadecimal characters. * &#x60;AES256&#x60; - AES-256-CMAC key type. Requires a 256-bit key represented by 64 hexadecimal characters. * &#x60;SHA1&#x60; - SHA1 key type. This option will be deprecated in a future release. Use AES-128-CMAC or AES-256-CMAC instead. | [optional] [default to "AES128"]
 **ServerName** | Pointer to **string** | Server hostname or IP address. | [optional] 
-**SymKeyId** | Pointer to **int64** | The key ID is a positive integer that identifies a cryptographic key used to authenticate NTP messages. | [optional] 
-**SymKeyValue** | Pointer to **string** | The value of the symmetric key. | [optional] 
+**SymKeyId** | Pointer to **int64** | A positive integer that identifies the cryptographic key used to authenticate NTP messages. This field is applicable only when the authentication scheme is SymKey. | [optional] 
+**SymKeyValue** | Pointer to **string** | The value of the symmetric key. This field is applicable only when the authentication scheme is SymKey. | [optional] 
+**TrustPoint** | Pointer to [**MoMoRef**](MoMoRef.md) |  | [optional] 
 
 ## Methods
 
@@ -69,6 +73,81 @@ and a boolean to check if the value has been set.
 
 SetObjectType sets ObjectType field to given value.
 
+
+### GetAuthScheme
+
+`func (o *NtpAuthNtpServer) GetAuthScheme() string`
+
+GetAuthScheme returns the AuthScheme field if non-nil, zero value otherwise.
+
+### GetAuthSchemeOk
+
+`func (o *NtpAuthNtpServer) GetAuthSchemeOk() (*string, bool)`
+
+GetAuthSchemeOk returns a tuple with the AuthScheme field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAuthScheme
+
+`func (o *NtpAuthNtpServer) SetAuthScheme(v string)`
+
+SetAuthScheme sets AuthScheme field to given value.
+
+### HasAuthScheme
+
+`func (o *NtpAuthNtpServer) HasAuthScheme() bool`
+
+HasAuthScheme returns a boolean if a field has been set.
+
+### GetCertificateType
+
+`func (o *NtpAuthNtpServer) GetCertificateType() string`
+
+GetCertificateType returns the CertificateType field if non-nil, zero value otherwise.
+
+### GetCertificateTypeOk
+
+`func (o *NtpAuthNtpServer) GetCertificateTypeOk() (*string, bool)`
+
+GetCertificateTypeOk returns a tuple with the CertificateType field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetCertificateType
+
+`func (o *NtpAuthNtpServer) SetCertificateType(v string)`
+
+SetCertificateType sets CertificateType field to given value.
+
+### HasCertificateType
+
+`func (o *NtpAuthNtpServer) HasCertificateType() bool`
+
+HasCertificateType returns a boolean if a field has been set.
+
+### GetIsSymKeyValueSet
+
+`func (o *NtpAuthNtpServer) GetIsSymKeyValueSet() bool`
+
+GetIsSymKeyValueSet returns the IsSymKeyValueSet field if non-nil, zero value otherwise.
+
+### GetIsSymKeyValueSetOk
+
+`func (o *NtpAuthNtpServer) GetIsSymKeyValueSetOk() (*bool, bool)`
+
+GetIsSymKeyValueSetOk returns a tuple with the IsSymKeyValueSet field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsSymKeyValueSet
+
+`func (o *NtpAuthNtpServer) SetIsSymKeyValueSet(v bool)`
+
+SetIsSymKeyValueSet sets IsSymKeyValueSet field to given value.
+
+### HasIsSymKeyValueSet
+
+`func (o *NtpAuthNtpServer) HasIsSymKeyValueSet() bool`
+
+HasIsSymKeyValueSet returns a boolean if a field has been set.
 
 ### GetKeyType
 
@@ -169,6 +248,31 @@ SetSymKeyValue sets SymKeyValue field to given value.
 `func (o *NtpAuthNtpServer) HasSymKeyValue() bool`
 
 HasSymKeyValue returns a boolean if a field has been set.
+
+### GetTrustPoint
+
+`func (o *NtpAuthNtpServer) GetTrustPoint() MoMoRef`
+
+GetTrustPoint returns the TrustPoint field if non-nil, zero value otherwise.
+
+### GetTrustPointOk
+
+`func (o *NtpAuthNtpServer) GetTrustPointOk() (*MoMoRef, bool)`
+
+GetTrustPointOk returns a tuple with the TrustPoint field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTrustPoint
+
+`func (o *NtpAuthNtpServer) SetTrustPoint(v MoMoRef)`
+
+SetTrustPoint sets TrustPoint field to given value.
+
+### HasTrustPoint
+
+`func (o *NtpAuthNtpServer) HasTrustPoint() bool`
+
+HasTrustPoint returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **NativeVlan** | Pointer to **int64** | Native VLAN ID of the virtual interface or the corresponding Vethernet on the peer Fabric Interconnect to which the virtual interface is connected. Native VLAN ID maps all incoming untagged traffic i.e. packets without a VLAN tag to the native VLAN for switching purposes. If the native VLAN is not a part of the allowed VLANs, it will automatically be added to the list of allowed VLANs. A native VLAN ID of 0 will indicate to the system to use the system default native VLAN ID and will also prevent native VLAN from being added to the allowed VLAN list. | [optional] [default to 0]
 **QinqEnabled** | Pointer to **bool** | Enable QinQ (802.1Q-in-802.1Q) Tunneling on the vNIC. | [optional] [default to false]
 **QinqVlan** | Pointer to **int64** | Select the VLAN ID for VIC QinQ (802.1Q-in-802.1Q) Tunneling. | [optional] [default to 2]
+**UplinkVlanSettings** | Pointer to [**NullableFabricUplinkVlanSettings**](FabricUplinkVlanSettings.md) |  | [optional] 
 
 ## Methods
 
@@ -170,6 +171,41 @@ SetQinqVlan sets QinqVlan field to given value.
 
 HasQinqVlan returns a boolean if a field has been set.
 
+### GetUplinkVlanSettings
+
+`func (o *FabricVlanSettings) GetUplinkVlanSettings() FabricUplinkVlanSettings`
+
+GetUplinkVlanSettings returns the UplinkVlanSettings field if non-nil, zero value otherwise.
+
+### GetUplinkVlanSettingsOk
+
+`func (o *FabricVlanSettings) GetUplinkVlanSettingsOk() (*FabricUplinkVlanSettings, bool)`
+
+GetUplinkVlanSettingsOk returns a tuple with the UplinkVlanSettings field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUplinkVlanSettings
+
+`func (o *FabricVlanSettings) SetUplinkVlanSettings(v FabricUplinkVlanSettings)`
+
+SetUplinkVlanSettings sets UplinkVlanSettings field to given value.
+
+### HasUplinkVlanSettings
+
+`func (o *FabricVlanSettings) HasUplinkVlanSettings() bool`
+
+HasUplinkVlanSettings returns a boolean if a field has been set.
+
+### SetUplinkVlanSettingsNil
+
+`func (o *FabricVlanSettings) SetUplinkVlanSettingsNil(b bool)`
+
+ SetUplinkVlanSettingsNil sets the value for UplinkVlanSettings to be an explicit nil
+
+### UnsetUplinkVlanSettings
+`func (o *FabricVlanSettings) UnsetUplinkVlanSettings()`
+
+UnsetUplinkVlanSettings ensures that no value is present for UplinkVlanSettings, not even an explicit nil
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

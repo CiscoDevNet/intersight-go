@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ClassId** | **string** | The fully-qualified name of the instantiated, concrete type. This property is used as a discriminator to identify the type of the payload when marshaling and unmarshaling data. | [default to "storage.PureObjectStoreUser"]
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "storage.PureObjectStoreUser"]
-**Created** | Pointer to **time.Time** | Creation time of the user. | [optional] [readonly] 
+**Created** | Pointer to **time.Time** | Creation time of the object store user. | [optional] [readonly] 
 **Name** | Pointer to **string** | Name of the object store user. | [optional] [readonly] 
 **ObjectStoreAccountName** | Pointer to **string** | Name of the object store account that owns this user. | [optional] [readonly] 
 **Uuid** | Pointer to **string** | A globally unique identifier for the object store user. | [optional] [readonly] 

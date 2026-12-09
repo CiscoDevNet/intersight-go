@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 **ClassId** | **string** | The fully-qualified name of the instantiated, concrete type. This property is used as a discriminator to identify the type of the payload when marshaling and unmarshaling data. | [default to "cond.AlarmSuppressionDryRun"]
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "cond.AlarmSuppressionDryRun"]
 **AlarmRules** | Pointer to [**[]CondAbstractAlarmRule**](CondAbstractAlarmRule.md) |  | [optional] 
-**RulesOperator** | Pointer to **string** | Operation that binds all the different rules together. * &#x60;All&#x60; - All is an AND condition applied against the individual conditions. * &#x60;Any&#x60; - Any is an OR condition applied against the individual conditions. | [optional] [default to "All"]
+**RulesOperator** | Pointer to **string** | Specifies how the rules are combined: All requires every rule to match; Any requires at least one rule to match. * &#x60;All&#x60; - All is an AND condition applied against the individual conditions. * &#x60;Any&#x60; - Any is an OR condition applied against the individual conditions. | [optional] [default to "All"]
 **Summary** | Pointer to [**NullableCondAlarmSuppressionDryRunSummary**](CondAlarmSuppressionDryRunSummary.md) |  | [optional] 
 **Account** | Pointer to [**NullableIamAccountRelationship**](IamAccountRelationship.md) |  | [optional] 
 **Organization** | Pointer to [**NullableOrganizationOrganizationRelationship**](OrganizationOrganizationRelationship.md) |  | [optional] 

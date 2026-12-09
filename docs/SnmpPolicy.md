@@ -10,6 +10,8 @@ Name | Type | Description | Notes
 **CommunityAccess** | Pointer to **string** | Controls access to the information in the inventory tables. Applicable only for SNMPv1 and SNMPv2c users. * &#x60;Disabled&#x60; - Blocks access to the information in the inventory tables. * &#x60;Limited&#x60; - Partial access to read the information in the inventory tables. * &#x60;Full&#x60; - Full access to read the information in the inventory tables. | [optional] [default to "Disabled"]
 **Enabled** | Pointer to **bool** | State of the SNMP Policy on the endpoint. If enabled, the endpoint sends SNMP traps to the designated host. | [optional] [default to true]
 **EngineId** | Pointer to **string** | User-defined unique identification of the static engine. | [optional] 
+**IsAccessCommunityStringSet** | Pointer to **bool** | Indicates whether the value of the &#39;accessCommunityString&#39; property has been set. | [optional] [readonly] [default to false]
+**IsTrapCommunitySet** | Pointer to **bool** | Indicates whether the value of the &#39;trapCommunity&#39; property has been set. | [optional] [readonly] [default to false]
 **SnmpPort** | Pointer to **int64** | Port on which Cisco IMC SNMP agent runs. Enter a value between 1-65535. Reserved ports not allowed (22, 23, 80, 123, 389, 443, 623, 636, 2068, 3268, 3269). | [optional] [default to 161]
 **SnmpTraps** | Pointer to [**[]SnmpTrap**](SnmpTrap.md) |  | [optional] 
 **SnmpUsers** | Pointer to [**[]SnmpUser**](SnmpUser.md) |  | [optional] 
@@ -179,6 +181,56 @@ SetEngineId sets EngineId field to given value.
 `func (o *SnmpPolicy) HasEngineId() bool`
 
 HasEngineId returns a boolean if a field has been set.
+
+### GetIsAccessCommunityStringSet
+
+`func (o *SnmpPolicy) GetIsAccessCommunityStringSet() bool`
+
+GetIsAccessCommunityStringSet returns the IsAccessCommunityStringSet field if non-nil, zero value otherwise.
+
+### GetIsAccessCommunityStringSetOk
+
+`func (o *SnmpPolicy) GetIsAccessCommunityStringSetOk() (*bool, bool)`
+
+GetIsAccessCommunityStringSetOk returns a tuple with the IsAccessCommunityStringSet field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsAccessCommunityStringSet
+
+`func (o *SnmpPolicy) SetIsAccessCommunityStringSet(v bool)`
+
+SetIsAccessCommunityStringSet sets IsAccessCommunityStringSet field to given value.
+
+### HasIsAccessCommunityStringSet
+
+`func (o *SnmpPolicy) HasIsAccessCommunityStringSet() bool`
+
+HasIsAccessCommunityStringSet returns a boolean if a field has been set.
+
+### GetIsTrapCommunitySet
+
+`func (o *SnmpPolicy) GetIsTrapCommunitySet() bool`
+
+GetIsTrapCommunitySet returns the IsTrapCommunitySet field if non-nil, zero value otherwise.
+
+### GetIsTrapCommunitySetOk
+
+`func (o *SnmpPolicy) GetIsTrapCommunitySetOk() (*bool, bool)`
+
+GetIsTrapCommunitySetOk returns a tuple with the IsTrapCommunitySet field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsTrapCommunitySet
+
+`func (o *SnmpPolicy) SetIsTrapCommunitySet(v bool)`
+
+SetIsTrapCommunitySet sets IsTrapCommunitySet field to given value.
+
+### HasIsTrapCommunitySet
+
+`func (o *SnmpPolicy) HasIsTrapCommunitySet() bool`
+
+HasIsTrapCommunitySet returns a boolean if a field has been set.
 
 ### GetSnmpPort
 

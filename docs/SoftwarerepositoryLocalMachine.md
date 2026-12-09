@@ -8,8 +8,7 @@ Name | Type | Description | Notes
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "softwarerepository.LocalMachine"]
 **DownloadUrl** | Pointer to **string** | When the import action in the file MO is updated with &#39;GeneratePreSignedDownloadUrl&#39;, Intersight returns a pre-signed URL in this property as part of the patch response. The user is expected to subsequently download the file using this URL. | [optional] [readonly] 
 **PartSize** | Pointer to **int64** | The chunk size (in bytes) for each part of the file to be uploaded. | [optional] 
-**UploadId** | Pointer to **string** | When the import action in file MO is updated with &#39;GeneratePreSignedUploadUrl&#39;, Intersight shall return a upload Id in this property as part of the PATCH response. | [optional] 
-**UploadUrl** | Pointer to **string** | When a file MO is created with &#39;LocalMachine&#39; as the source, Intersight returns a pre-signed URL in this property as part of the POST response. The user is expected to subsequently upload the file content using this URL. Once the upload is completed, the user is expected to patch the uploader object&#39;s transfer state to success. | [optional] [readonly] 
+**UploadUrl** | Pointer to **string** | A pre-signed upload URL returned only in the response that creates a file with &#39;LocalMachine&#39; as its source and &#39;GeneratePreSignedUploadUrl&#39; as its import action. The URL is not stored or returned by subsequent reads or updates and cannot be supplied by the client. Upload the file content using this URL, then set the file&#39;s import action to &#39;CompleteImportProcess&#39;. | [optional] 
 **UploadUrls** | Pointer to **[]string** |  | [optional] 
 
 ## Methods
@@ -120,31 +119,6 @@ SetPartSize sets PartSize field to given value.
 `func (o *SoftwarerepositoryLocalMachine) HasPartSize() bool`
 
 HasPartSize returns a boolean if a field has been set.
-
-### GetUploadId
-
-`func (o *SoftwarerepositoryLocalMachine) GetUploadId() string`
-
-GetUploadId returns the UploadId field if non-nil, zero value otherwise.
-
-### GetUploadIdOk
-
-`func (o *SoftwarerepositoryLocalMachine) GetUploadIdOk() (*string, bool)`
-
-GetUploadIdOk returns a tuple with the UploadId field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUploadId
-
-`func (o *SoftwarerepositoryLocalMachine) SetUploadId(v string)`
-
-SetUploadId sets UploadId field to given value.
-
-### HasUploadId
-
-`func (o *SoftwarerepositoryLocalMachine) HasUploadId() bool`
-
-HasUploadId returns a boolean if a field has been set.
 
 ### GetUploadUrl
 

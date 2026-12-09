@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ClassId** | **string** | The fully-qualified name of the instantiated, concrete type. This property is used as a discriminator to identify the type of the payload when marshaling and unmarshaling data. | [default to "storage.PureFlashBladeUtilization"]
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "storage.PureFlashBladeUtilization"]
-**AvailableProvisioned** | Pointer to **int64** | The amount of space left that the current object can grow before writes are stopped due to a hard limit quota being hit. The value is total_provisioned minus the virtual space used. | [optional] [readonly] 
+**AvailableProvisioned** | Pointer to **int64** | The amount of space left that the current object can grow before writes are stopped due to a hard limit quota being hit. The value total_provisioned minus the virtual space used. | [optional] [readonly] 
 **AvailableRatio** | Pointer to **float32** | The ratio of the available space versus the total provisioned space. | [optional] [readonly] 
 **DataReduction** | Pointer to **float32** | Reduction of data. Ratio of mapped sectors versus the amount of physical space the data occupies after data compression and deduplication. | [optional] [readonly] 
 **Destroyed** | Pointer to **int64** | Unique physical space (excluding snapshots) occupied by destroyed data within the child containers, in bytes. | [optional] [readonly] 
@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 **Snapshot** | Pointer to **int64** | Physical usage by snapshots, other than unique in bytes. | [optional] [readonly] 
 **TotalProvisioned** | Pointer to **int64** | The effective provisioned size of the container, at which a hard limit will be applied. For the array, this is the sum of the file systems and accounts. Measured in bytes. | [optional] [readonly] 
 **Unique** | Pointer to **int64** | Unique physical space occupied by customer data, in bytes. Excludes shared space, snapshots, and metadata. | [optional] [readonly] 
-**Virtual** | Pointer to **int64** | Logically consumed space for the object, in bytes. | [optional] [readonly] 
+**Virtual** | Pointer to **int64** | Virtual space consumed on the array, in bytes. | [optional] [readonly] 
 
 ## Methods
 

@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "storage.PureObjectBucket"]
 **BucketName** | Pointer to **string** | Name of the bucket within the object store account. | [optional] [readonly] 
 **BucketType** | Pointer to **string** | Type of the bucket (e.g., multi-site-writable). | [optional] [readonly] 
-**Created** | Pointer to **time.Time** | Creation time of the bucket. | [optional] [readonly] 
+**Created** | Pointer to **time.Time** | Creation time of the object bucket. | [optional] [readonly] 
 **Destroyed** | Pointer to **bool** | Whether the bucket has been destroyed. | [optional] [readonly] 
 **HardLimitEnabled** | Pointer to **bool** | Whether the hard limit is enabled for the bucket. | [optional] [readonly] 
 **Name** | Pointer to **string** | Unique name of the bucket (combination of account name and bucket name). | [optional] [readonly] 
@@ -18,9 +18,10 @@ Name | Type | Description | Notes
 **RetentionLock** | Pointer to **string** | Retention lock status for the bucket. | [optional] [readonly] 
 **StorageUtilization** | Pointer to [**StoragePureFlashBladeUtilization**](StoragePureFlashBladeUtilization.md) |  | [optional] 
 **Uuid** | Pointer to **string** | A globally unique identifier for the bucket. | [optional] [readonly] 
-**Vendor** | Pointer to **string** | Vendor of the storage array. | [optional] [readonly] 
+**Vendor** | Pointer to **string** | Vendor of the FlashBlade storage array. | [optional] [readonly] 
 **Version** | Pointer to **string** | Version of the FlashBlade array. | [optional] [readonly] 
 **Versioning** | Pointer to **string** | Versioning mode for the bucket. | [optional] [readonly] 
+**AccessPolicies** | Pointer to [**[]StoragePureBucketAccessPolicyRelationship**](StoragePureBucketAccessPolicyRelationship.md) | An array of relationships to storagePureBucketAccessPolicy resources. | [optional] [readonly] 
 **Array** | Pointer to [**NullableStoragePureFlashBladeSystemRelationship**](StoragePureFlashBladeSystemRelationship.md) |  | [optional] 
 **ObjectStoreAccount** | Pointer to [**NullableStoragePureObjectStoreAccountRelationship**](StoragePureObjectStoreAccountRelationship.md) |  | [optional] 
 **RegisteredDevice** | Pointer to [**NullableAssetDeviceRegistrationRelationship**](AssetDeviceRegistrationRelationship.md) |  | [optional] 
@@ -459,6 +460,41 @@ SetVersioning sets Versioning field to given value.
 
 HasVersioning returns a boolean if a field has been set.
 
+### GetAccessPolicies
+
+`func (o *StoragePureObjectBucket) GetAccessPolicies() []StoragePureBucketAccessPolicyRelationship`
+
+GetAccessPolicies returns the AccessPolicies field if non-nil, zero value otherwise.
+
+### GetAccessPoliciesOk
+
+`func (o *StoragePureObjectBucket) GetAccessPoliciesOk() (*[]StoragePureBucketAccessPolicyRelationship, bool)`
+
+GetAccessPoliciesOk returns a tuple with the AccessPolicies field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAccessPolicies
+
+`func (o *StoragePureObjectBucket) SetAccessPolicies(v []StoragePureBucketAccessPolicyRelationship)`
+
+SetAccessPolicies sets AccessPolicies field to given value.
+
+### HasAccessPolicies
+
+`func (o *StoragePureObjectBucket) HasAccessPolicies() bool`
+
+HasAccessPolicies returns a boolean if a field has been set.
+
+### SetAccessPoliciesNil
+
+`func (o *StoragePureObjectBucket) SetAccessPoliciesNil(b bool)`
+
+ SetAccessPoliciesNil sets the value for AccessPolicies to be an explicit nil
+
+### UnsetAccessPolicies
+`func (o *StoragePureObjectBucket) UnsetAccessPolicies()`
+
+UnsetAccessPolicies ensures that no value is present for AccessPolicies, not even an explicit nil
 ### GetArray
 
 `func (o *StoragePureObjectBucket) GetArray() StoragePureFlashBladeSystemRelationship`

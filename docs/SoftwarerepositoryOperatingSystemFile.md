@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "softwarerepository.OperatingSystemFile"]
 **FileName** | Pointer to **string** | File name of the uploaded image. | [optional] 
 **ImportProgress** | Pointer to **int64** | The progress percentage for the import operation. | [optional] 
-**SampleHashes** | Pointer to **string** | File sample hashes at deterministic positions for efficient duplicate detection of large files. | [optional] 
+**SampleHashes** | Pointer to **string** | This field is deprecated and no longer used. | [optional] 
 **Vendor** | Pointer to **string** | The vendor or publisher of this file. | [optional] 
 **Catalog** | Pointer to [**NullableSoftwarerepositoryCatalogRelationship**](SoftwarerepositoryCatalogRelationship.md) |  | [optional] 
 

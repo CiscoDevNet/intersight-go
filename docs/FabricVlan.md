@@ -10,10 +10,12 @@ Name | Type | Description | Notes
 **AutoAllowOnInterSwitchPorts** | Pointer to **bool** | Restricts this VLAN to intra-chassis traffic only. It does not carry traffic outside the chassis. | [optional] [default to false]
 **AutoAllowOnSecureRouterRoles** | Pointer to **bool** | Automatically applies VLANs to backplane ports connected to slots configured with secure router roles. | [optional] [default to false]
 **AutoAllowOnUplinks** | Pointer to **bool** | Enable to automatically allow this VLAN on all uplinks. Disable must be specified for Disjoint Layer 2 VLAN configuration. Default VLAN-1 cannot be configured as Disjoint Layer 2 VLAN. | [optional] [default to true]
+**EnableUvfTagging** | Pointer to **bool** | Enable or disable UVF tagging. Set to true at least one UVF tag to VLAN mapping is present. | [optional] [default to false]
 **IsNative** | Pointer to **bool** | Used to define whether this VLAN is to be classified as &#39;native&#39; for traffic in this switch. | [optional] 
 **Name** | Pointer to **string** | The &#39;name&#39; used to identify this VLAN. | [optional] 
 **PrimaryVlanId** | Pointer to **int64** | The Primary VLAN ID of the VLAN, if the sharing type of the VLAN is Isolated or Community. | [optional] [default to 0]
 **SharingType** | Pointer to **string** | The sharing type of this VLAN. * &#x60;None&#x60; - This represents a regular VLAN. * &#x60;Primary&#x60; - This represents a primary VLAN. * &#x60;Isolated&#x60; - This represents an isolated VLAN. * &#x60;Community&#x60; - This represents a community VLAN. | [optional] [default to "None"]
+**UvfTagToVlanMapping** | Pointer to [**NullableFabricUvfTagToVlanMapping**](FabricUvfTagToVlanMapping.md) |  | [optional] 
 **VlanId** | Pointer to **int64** | The identifier for this Virtual LAN. | [optional] 
 **EthNetworkPolicy** | Pointer to [**NullableFabricEthNetworkPolicyRelationship**](FabricEthNetworkPolicyRelationship.md) |  | [optional] 
 **MulticastPolicy** | Pointer to [**NullableFabricMulticastPolicyRelationship**](FabricMulticastPolicyRelationship.md) |  | [optional] 
@@ -178,6 +180,31 @@ SetAutoAllowOnUplinks sets AutoAllowOnUplinks field to given value.
 
 HasAutoAllowOnUplinks returns a boolean if a field has been set.
 
+### GetEnableUvfTagging
+
+`func (o *FabricVlan) GetEnableUvfTagging() bool`
+
+GetEnableUvfTagging returns the EnableUvfTagging field if non-nil, zero value otherwise.
+
+### GetEnableUvfTaggingOk
+
+`func (o *FabricVlan) GetEnableUvfTaggingOk() (*bool, bool)`
+
+GetEnableUvfTaggingOk returns a tuple with the EnableUvfTagging field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEnableUvfTagging
+
+`func (o *FabricVlan) SetEnableUvfTagging(v bool)`
+
+SetEnableUvfTagging sets EnableUvfTagging field to given value.
+
+### HasEnableUvfTagging
+
+`func (o *FabricVlan) HasEnableUvfTagging() bool`
+
+HasEnableUvfTagging returns a boolean if a field has been set.
+
 ### GetIsNative
 
 `func (o *FabricVlan) GetIsNative() bool`
@@ -278,6 +305,41 @@ SetSharingType sets SharingType field to given value.
 
 HasSharingType returns a boolean if a field has been set.
 
+### GetUvfTagToVlanMapping
+
+`func (o *FabricVlan) GetUvfTagToVlanMapping() FabricUvfTagToVlanMapping`
+
+GetUvfTagToVlanMapping returns the UvfTagToVlanMapping field if non-nil, zero value otherwise.
+
+### GetUvfTagToVlanMappingOk
+
+`func (o *FabricVlan) GetUvfTagToVlanMappingOk() (*FabricUvfTagToVlanMapping, bool)`
+
+GetUvfTagToVlanMappingOk returns a tuple with the UvfTagToVlanMapping field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUvfTagToVlanMapping
+
+`func (o *FabricVlan) SetUvfTagToVlanMapping(v FabricUvfTagToVlanMapping)`
+
+SetUvfTagToVlanMapping sets UvfTagToVlanMapping field to given value.
+
+### HasUvfTagToVlanMapping
+
+`func (o *FabricVlan) HasUvfTagToVlanMapping() bool`
+
+HasUvfTagToVlanMapping returns a boolean if a field has been set.
+
+### SetUvfTagToVlanMappingNil
+
+`func (o *FabricVlan) SetUvfTagToVlanMappingNil(b bool)`
+
+ SetUvfTagToVlanMappingNil sets the value for UvfTagToVlanMapping to be an explicit nil
+
+### UnsetUvfTagToVlanMapping
+`func (o *FabricVlan) UnsetUvfTagToVlanMapping()`
+
+UnsetUvfTagToVlanMapping ensures that no value is present for UvfTagToVlanMapping, not even an explicit nil
 ### GetVlanId
 
 `func (o *FabricVlan) GetVlanId() int64`
