@@ -16,6 +16,7 @@ Name | Type | Description | Notes
 **StorageUtilization** | Pointer to [**StoragePureFlashBladeUtilization**](StoragePureFlashBladeUtilization.md) |  | [optional] 
 **Writable** | Pointer to **bool** | Whether the file system is writable or not. If false, this overrides any protocol or file permission settings and prevents changes. | [optional] [readonly] 
 **Array** | Pointer to [**NullableStoragePureFlashBladeSystemRelationship**](StoragePureFlashBladeSystemRelationship.md) |  | [optional] 
+**Policies** | Pointer to [**[]StoragePureFlashBladePolicyRelationship**](StoragePureFlashBladePolicyRelationship.md) | An array of relationships to storagePureFlashBladePolicy resources. | [optional] [readonly] 
 **RegisteredDevice** | Pointer to [**NullableAssetDeviceRegistrationRelationship**](AssetDeviceRegistrationRelationship.md) |  | [optional] 
 
 ## Methods
@@ -337,6 +338,41 @@ HasArray returns a boolean if a field has been set.
 `func (o *StoragePureFlashBladeFileSystem) UnsetArray()`
 
 UnsetArray ensures that no value is present for Array, not even an explicit nil
+### GetPolicies
+
+`func (o *StoragePureFlashBladeFileSystem) GetPolicies() []StoragePureFlashBladePolicyRelationship`
+
+GetPolicies returns the Policies field if non-nil, zero value otherwise.
+
+### GetPoliciesOk
+
+`func (o *StoragePureFlashBladeFileSystem) GetPoliciesOk() (*[]StoragePureFlashBladePolicyRelationship, bool)`
+
+GetPoliciesOk returns a tuple with the Policies field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPolicies
+
+`func (o *StoragePureFlashBladeFileSystem) SetPolicies(v []StoragePureFlashBladePolicyRelationship)`
+
+SetPolicies sets Policies field to given value.
+
+### HasPolicies
+
+`func (o *StoragePureFlashBladeFileSystem) HasPolicies() bool`
+
+HasPolicies returns a boolean if a field has been set.
+
+### SetPoliciesNil
+
+`func (o *StoragePureFlashBladeFileSystem) SetPoliciesNil(b bool)`
+
+ SetPoliciesNil sets the value for Policies to be an explicit nil
+
+### UnsetPolicies
+`func (o *StoragePureFlashBladeFileSystem) UnsetPolicies()`
+
+UnsetPolicies ensures that no value is present for Policies, not even an explicit nil
 ### GetRegisteredDevice
 
 `func (o *StoragePureFlashBladeFileSystem) GetRegisteredDevice() AssetDeviceRegistrationRelationship`

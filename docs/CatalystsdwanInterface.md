@@ -11,6 +11,7 @@ Name | Type | Description | Notes
 **InterfaceName** | Pointer to **string** | The name of the interface on the WAN Edge Device. | [optional] [readonly] 
 **InterfaceType** | Pointer to **string** | The type of the interface (Portchannel, Sub-interfaces, tunnels, SVIs, Routed ports). * &#x60;Unknown&#x60; - Interface type is unknown. * &#x60;Loopback&#x60; - Interface type is loopback. * &#x60;Port Channel&#x60; - Interface type is port channel. * &#x60;Sub-Interface&#x60; - Interface type is sub-interface. * &#x60;Tunnel&#x60; - Interface type is tunnel. * &#x60;SVI&#x60; - Interface type is SVI (Switched Virtual Interface). * &#x60;Routed Port&#x60; - Interface type is routed port. | [optional] [readonly] [default to "Unknown"]
 **IpAddress** | Pointer to **string** | The IP address assigned to the WAN Edge Device interface. | [optional] [readonly] 
+**Ipv6Address** | Pointer to **string** | The IPv6 address assigned to the WAN Edge Device interface. | [optional] [readonly] 
 **IsNativeVlan** | Pointer to **bool** | Indicates whether the sub-interface&#39;s VLAN is configured as a native VLAN. | [optional] [readonly] 
 **LocalSystemIp** | Pointer to **string** | The local System IP address of the WAN Edge Device configured on the device. | [optional] [readonly] 
 **MacAddress** | Pointer to **string** | The MAC address of the interface. | [optional] [readonly] 
@@ -205,6 +206,31 @@ SetIpAddress sets IpAddress field to given value.
 `func (o *CatalystsdwanInterface) HasIpAddress() bool`
 
 HasIpAddress returns a boolean if a field has been set.
+
+### GetIpv6Address
+
+`func (o *CatalystsdwanInterface) GetIpv6Address() string`
+
+GetIpv6Address returns the Ipv6Address field if non-nil, zero value otherwise.
+
+### GetIpv6AddressOk
+
+`func (o *CatalystsdwanInterface) GetIpv6AddressOk() (*string, bool)`
+
+GetIpv6AddressOk returns a tuple with the Ipv6Address field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIpv6Address
+
+`func (o *CatalystsdwanInterface) SetIpv6Address(v string)`
+
+SetIpv6Address sets Ipv6Address field to given value.
+
+### HasIpv6Address
+
+`func (o *CatalystsdwanInterface) HasIpv6Address() bool`
+
+HasIpv6Address returns a boolean if a field has been set.
 
 ### GetIsNativeVlan
 

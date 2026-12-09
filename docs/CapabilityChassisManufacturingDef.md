@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **Caption** | Pointer to **string** | Caption for Chassis enclosure. | [optional] 
 **ChassisCodeName** | Pointer to **string** | Chassis Code Name for Chassis enclosure. | [optional] 
 **Description** | Pointer to **string** | Description for Chassis enclosure. | [optional] 
+**IsUnifiedEdge** | Pointer to **bool** | Indicates whether the Chassis enclosure is a Unified Edge chassis. | [optional] 
 **Pid** | Pointer to **string** | Product Identifier for a Chassis enclosure. | [optional] 
 **ProductName** | Pointer to **string** | Product Name for Chassis enclosure. | [optional] 
 **Sku** | Pointer to **string** | SKU information for Chassis enclosure. | [optional] 
@@ -147,6 +148,31 @@ SetDescription sets Description field to given value.
 `func (o *CapabilityChassisManufacturingDef) HasDescription() bool`
 
 HasDescription returns a boolean if a field has been set.
+
+### GetIsUnifiedEdge
+
+`func (o *CapabilityChassisManufacturingDef) GetIsUnifiedEdge() bool`
+
+GetIsUnifiedEdge returns the IsUnifiedEdge field if non-nil, zero value otherwise.
+
+### GetIsUnifiedEdgeOk
+
+`func (o *CapabilityChassisManufacturingDef) GetIsUnifiedEdgeOk() (*bool, bool)`
+
+GetIsUnifiedEdgeOk returns a tuple with the IsUnifiedEdge field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsUnifiedEdge
+
+`func (o *CapabilityChassisManufacturingDef) SetIsUnifiedEdge(v bool)`
+
+SetIsUnifiedEdge sets IsUnifiedEdge field to given value.
+
+### HasIsUnifiedEdge
+
+`func (o *CapabilityChassisManufacturingDef) HasIsUnifiedEdge() bool`
+
+HasIsUnifiedEdge returns a boolean if a field has been set.
 
 ### GetPid
 

@@ -13,6 +13,7 @@ Name | Type | Description | Notes
 **ApplianceAccount** | Pointer to [**NullableIamAccountRelationship**](IamAccountRelationship.md) |  | [optional] 
 **Organization** | Pointer to [**NullableOrganizationOrganizationRelationship**](OrganizationOrganizationRelationship.md) |  | [optional] 
 **Profiles** | Pointer to [**[]PolicyAbstractConfigProfileRelationship**](PolicyAbstractConfigProfileRelationship.md) | An array of relationships to policyAbstractConfigProfile resources. | [optional] 
+**TrustPoints** | Pointer to [**[]IamTrustPointRelationship**](IamTrustPointRelationship.md) | An array of relationships to iamTrustPoint resources. | [optional] [readonly] 
 
 ## Methods
 
@@ -298,6 +299,41 @@ HasProfiles returns a boolean if a field has been set.
 `func (o *NtpPolicy) UnsetProfiles()`
 
 UnsetProfiles ensures that no value is present for Profiles, not even an explicit nil
+### GetTrustPoints
+
+`func (o *NtpPolicy) GetTrustPoints() []IamTrustPointRelationship`
+
+GetTrustPoints returns the TrustPoints field if non-nil, zero value otherwise.
+
+### GetTrustPointsOk
+
+`func (o *NtpPolicy) GetTrustPointsOk() (*[]IamTrustPointRelationship, bool)`
+
+GetTrustPointsOk returns a tuple with the TrustPoints field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTrustPoints
+
+`func (o *NtpPolicy) SetTrustPoints(v []IamTrustPointRelationship)`
+
+SetTrustPoints sets TrustPoints field to given value.
+
+### HasTrustPoints
+
+`func (o *NtpPolicy) HasTrustPoints() bool`
+
+HasTrustPoints returns a boolean if a field has been set.
+
+### SetTrustPointsNil
+
+`func (o *NtpPolicy) SetTrustPointsNil(b bool)`
+
+ SetTrustPointsNil sets the value for TrustPoints to be an explicit nil
+
+### UnsetTrustPoints
+`func (o *NtpPolicy) UnsetTrustPoints()`
+
+UnsetTrustPoints ensures that no value is present for TrustPoints, not even an explicit nil
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

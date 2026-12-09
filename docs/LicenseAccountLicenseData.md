@@ -41,8 +41,6 @@ Name | Type | Description | Notes
 **IksLicenseCount** | Pointer to [**NullableLicenseIksLicenseCountRelationship**](LicenseIksLicenseCountRelationship.md) |  | [optional] 
 **IncCustomerOp** | Pointer to [**NullableLicenseIncCustomerOpRelationship**](LicenseIncCustomerOpRelationship.md) |  | [optional] 
 **IncLicenseCount** | Pointer to [**NullableLicenseIncLicenseCountRelationship**](LicenseIncLicenseCountRelationship.md) |  | [optional] 
-**IwoCustomerOp** | Pointer to [**NullableLicenseIwoCustomerOpRelationship**](LicenseIwoCustomerOpRelationship.md) |  | [optional] 
-**IwoLicenseCount** | Pointer to [**NullableLicenseIwoLicenseCountRelationship**](LicenseIwoLicenseCountRelationship.md) |  | [optional] 
 **LicenseInfoView** | Pointer to [**NullableLicenseLicenseInfoViewRelationship**](LicenseLicenseInfoViewRelationship.md) |  | [optional] 
 **LicenseRegistrationStatus** | Pointer to [**NullableLicenseLicenseRegistrationStatusRelationship**](LicenseLicenseRegistrationStatusRelationship.md) |  | [optional] 
 **Licenseinfos** | Pointer to [**[]LicenseLicenseInfoRelationship**](LicenseLicenseInfoRelationship.md) | An array of relationships to licenseLicenseInfo resources. | [optional] 
@@ -1062,76 +1060,6 @@ HasIncLicenseCount returns a boolean if a field has been set.
 `func (o *LicenseAccountLicenseData) UnsetIncLicenseCount()`
 
 UnsetIncLicenseCount ensures that no value is present for IncLicenseCount, not even an explicit nil
-### GetIwoCustomerOp
-
-`func (o *LicenseAccountLicenseData) GetIwoCustomerOp() LicenseIwoCustomerOpRelationship`
-
-GetIwoCustomerOp returns the IwoCustomerOp field if non-nil, zero value otherwise.
-
-### GetIwoCustomerOpOk
-
-`func (o *LicenseAccountLicenseData) GetIwoCustomerOpOk() (*LicenseIwoCustomerOpRelationship, bool)`
-
-GetIwoCustomerOpOk returns a tuple with the IwoCustomerOp field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIwoCustomerOp
-
-`func (o *LicenseAccountLicenseData) SetIwoCustomerOp(v LicenseIwoCustomerOpRelationship)`
-
-SetIwoCustomerOp sets IwoCustomerOp field to given value.
-
-### HasIwoCustomerOp
-
-`func (o *LicenseAccountLicenseData) HasIwoCustomerOp() bool`
-
-HasIwoCustomerOp returns a boolean if a field has been set.
-
-### SetIwoCustomerOpNil
-
-`func (o *LicenseAccountLicenseData) SetIwoCustomerOpNil(b bool)`
-
- SetIwoCustomerOpNil sets the value for IwoCustomerOp to be an explicit nil
-
-### UnsetIwoCustomerOp
-`func (o *LicenseAccountLicenseData) UnsetIwoCustomerOp()`
-
-UnsetIwoCustomerOp ensures that no value is present for IwoCustomerOp, not even an explicit nil
-### GetIwoLicenseCount
-
-`func (o *LicenseAccountLicenseData) GetIwoLicenseCount() LicenseIwoLicenseCountRelationship`
-
-GetIwoLicenseCount returns the IwoLicenseCount field if non-nil, zero value otherwise.
-
-### GetIwoLicenseCountOk
-
-`func (o *LicenseAccountLicenseData) GetIwoLicenseCountOk() (*LicenseIwoLicenseCountRelationship, bool)`
-
-GetIwoLicenseCountOk returns a tuple with the IwoLicenseCount field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIwoLicenseCount
-
-`func (o *LicenseAccountLicenseData) SetIwoLicenseCount(v LicenseIwoLicenseCountRelationship)`
-
-SetIwoLicenseCount sets IwoLicenseCount field to given value.
-
-### HasIwoLicenseCount
-
-`func (o *LicenseAccountLicenseData) HasIwoLicenseCount() bool`
-
-HasIwoLicenseCount returns a boolean if a field has been set.
-
-### SetIwoLicenseCountNil
-
-`func (o *LicenseAccountLicenseData) SetIwoLicenseCountNil(b bool)`
-
- SetIwoLicenseCountNil sets the value for IwoLicenseCount to be an explicit nil
-
-### UnsetIwoLicenseCount
-`func (o *LicenseAccountLicenseData) UnsetIwoLicenseCount()`
-
-UnsetIwoLicenseCount ensures that no value is present for IwoLicenseCount, not even an explicit nil
 ### GetLicenseInfoView
 
 `func (o *LicenseAccountLicenseData) GetLicenseInfoView() LicenseLicenseInfoViewRelationship`

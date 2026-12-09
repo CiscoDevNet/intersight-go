@@ -11,6 +11,8 @@ Name | Type | Description | Notes
 **AdminLocatorLedActionState** | Pointer to **string** | Defines status of action performed on AdminLocatorLedState. * &#x60;None&#x60; - Nil value when no action has been triggered by the user. * &#x60;Applied&#x60; - User configured settings are in applied state. * &#x60;Applying&#x60; - User settings are being applied on the target server. * &#x60;Failed&#x60; - User configured settings could not be applied. * &#x60;Scheduled&#x60; - User configured settings are scheduled to be applied. | [optional] [default to "None"]
 **ConfigEvacState** | Pointer to **string** | Captures the status of evacuation on this switch. * &#x60;None&#x60; - Nil value when no action has been triggered by the user. * &#x60;Applied&#x60; - User configured settings are in applied state. * &#x60;Applying&#x60; - User settings are being applied on the target server. * &#x60;Failed&#x60; - User configured settings could not be applied. * &#x60;Scheduled&#x60; - User configured settings are scheduled to be applied. | [optional] [default to "None"]
 **ForceEvac** | Pointer to **bool** | Evacuation is blocked by the system if it can cause a traffic outage in the domain. Select \&quot;Force Evacuation\&quot; only if system rejects the operation and you want to override that. | [optional] 
+**ReapplyConfigAction** | Pointer to **string** | An action to reapply the Fabric Interconnect configuration. * &#x60;None&#x60; - No reapply configuration action is triggered on the Fabric Interconnect. * &#x60;ReapplyConfig&#x60; - Trigger the reapply configuration workflow for the Fabric Interconnect. | [optional] [default to "None"]
+**ReapplyConfigActionState** | Pointer to **string** | Current status of the reapply configuration operation executed on the Fabric Interconnect. * &#x60;None&#x60; - Nil value when no action has been triggered by the user. * &#x60;Applied&#x60; - User configured settings are in applied state. * &#x60;Applying&#x60; - User settings are being applied on the target server. * &#x60;Failed&#x60; - User configured settings could not be applied. * &#x60;Scheduled&#x60; - User configured settings are scheduled to be applied. | [optional] [readonly] [default to "None"]
 **ResetAction** | Pointer to [**NullableEquipmentResetAction**](EquipmentResetAction.md) |  | [optional] 
 **ResetActionState** | Pointer to **string** | Current status of the reset operation executed on the Fabric Interconnect. * &#x60;None&#x60; - Nil value when no action has been triggered by the user. * &#x60;Applied&#x60; - User configured settings are in applied state. * &#x60;Applying&#x60; - User settings are being applied on the target server. * &#x60;Failed&#x60; - User configured settings could not be applied. * &#x60;Scheduled&#x60; - User configured settings are scheduled to be applied. | [optional] [default to "None"]
 **SwitchName** | Pointer to **string** | Name of the switch on which the switch operation is performed. | [optional] [readonly] 
@@ -200,6 +202,56 @@ SetForceEvac sets ForceEvac field to given value.
 `func (o *EquipmentSwitchOperation) HasForceEvac() bool`
 
 HasForceEvac returns a boolean if a field has been set.
+
+### GetReapplyConfigAction
+
+`func (o *EquipmentSwitchOperation) GetReapplyConfigAction() string`
+
+GetReapplyConfigAction returns the ReapplyConfigAction field if non-nil, zero value otherwise.
+
+### GetReapplyConfigActionOk
+
+`func (o *EquipmentSwitchOperation) GetReapplyConfigActionOk() (*string, bool)`
+
+GetReapplyConfigActionOk returns a tuple with the ReapplyConfigAction field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetReapplyConfigAction
+
+`func (o *EquipmentSwitchOperation) SetReapplyConfigAction(v string)`
+
+SetReapplyConfigAction sets ReapplyConfigAction field to given value.
+
+### HasReapplyConfigAction
+
+`func (o *EquipmentSwitchOperation) HasReapplyConfigAction() bool`
+
+HasReapplyConfigAction returns a boolean if a field has been set.
+
+### GetReapplyConfigActionState
+
+`func (o *EquipmentSwitchOperation) GetReapplyConfigActionState() string`
+
+GetReapplyConfigActionState returns the ReapplyConfigActionState field if non-nil, zero value otherwise.
+
+### GetReapplyConfigActionStateOk
+
+`func (o *EquipmentSwitchOperation) GetReapplyConfigActionStateOk() (*string, bool)`
+
+GetReapplyConfigActionStateOk returns a tuple with the ReapplyConfigActionState field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetReapplyConfigActionState
+
+`func (o *EquipmentSwitchOperation) SetReapplyConfigActionState(v string)`
+
+SetReapplyConfigActionState sets ReapplyConfigActionState field to given value.
+
+### HasReapplyConfigActionState
+
+`func (o *EquipmentSwitchOperation) HasReapplyConfigActionState() bool`
+
+HasReapplyConfigActionState returns a boolean if a field has been set.
 
 ### GetResetAction
 

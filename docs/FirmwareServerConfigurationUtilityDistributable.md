@@ -6,6 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ClassId** | **string** | The fully-qualified name of the instantiated, concrete type. This property is used as a discriminator to identify the type of the payload when marshaling and unmarshaling data. | [default to "firmware.ServerConfigurationUtilityDistributable"]
 **ObjectType** | **string** | The fully-qualified name of the instantiated, concrete type. The value should be the same as the &#39;ClassId&#39; property. | [default to "firmware.ServerConfigurationUtilityDistributable"]
+**ImportProgress** | Pointer to **int64** | The progress percentage for the import operation. | [optional] 
 **Catalog** | Pointer to [**NullableSoftwarerepositoryCatalogRelationship**](SoftwarerepositoryCatalogRelationship.md) |  | [optional] 
 
 ## Methods
@@ -66,6 +67,31 @@ and a boolean to check if the value has been set.
 
 SetObjectType sets ObjectType field to given value.
 
+
+### GetImportProgress
+
+`func (o *FirmwareServerConfigurationUtilityDistributable) GetImportProgress() int64`
+
+GetImportProgress returns the ImportProgress field if non-nil, zero value otherwise.
+
+### GetImportProgressOk
+
+`func (o *FirmwareServerConfigurationUtilityDistributable) GetImportProgressOk() (*int64, bool)`
+
+GetImportProgressOk returns a tuple with the ImportProgress field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetImportProgress
+
+`func (o *FirmwareServerConfigurationUtilityDistributable) SetImportProgress(v int64)`
+
+SetImportProgress sets ImportProgress field to given value.
+
+### HasImportProgress
+
+`func (o *FirmwareServerConfigurationUtilityDistributable) HasImportProgress() bool`
+
+HasImportProgress returns a boolean if a field has been set.
 
 ### GetCatalog
 

@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **Community** | Pointer to **string** | SNMP community group used for sending SNMP trap to other devices. Applicable only for SNMP v2c. | [optional] 
 **Destination** | Pointer to **string** | Address to which the SNMP trap information is sent. | [optional] 
 **Enabled** | Pointer to **bool** | Enables/disables the trap on the server If enabled, trap is active on the server. | [optional] [default to true]
+**IsCommunitySet** | Pointer to **bool** | Indicates whether the value of the &#39;community&#39; property has been set. | [optional] [readonly] [default to false]
 **Port** | Pointer to **int64** | Port used by the server to communicate with the trap destination. Enter a value between 1-65535. Reserved ports not allowed (22, 23, 80, 123, 389, 443, 623, 636, 2068, 3268, 3269). | [optional] [default to 162]
 **SecurityLevel** | Pointer to **string** | Security level of the trap receiver used for communication. * &#x60;AuthPriv&#x60; - The user requires both an authorization password and a privacy password. * &#x60;NoAuthNoPriv&#x60; - The user does not require an authorization or privacy password. * &#x60;AuthNoPriv&#x60; - The user requires an authorization password but not a privacy password. | [optional] [readonly] [default to "AuthPriv"]
 **Type** | Pointer to **string** | Type of trap which decides whether to receive a notification when a trap is received at the destination. * &#x60;Trap&#x60; - Do not receive notifications when trap is sent to the destination. * &#x60;Inform&#x60; - Receive notifications when trap is sent to the destination. This option is valid only for V2 users. | [optional] [default to "Trap"]
@@ -149,6 +150,31 @@ SetEnabled sets Enabled field to given value.
 `func (o *SnmpTrap) HasEnabled() bool`
 
 HasEnabled returns a boolean if a field has been set.
+
+### GetIsCommunitySet
+
+`func (o *SnmpTrap) GetIsCommunitySet() bool`
+
+GetIsCommunitySet returns the IsCommunitySet field if non-nil, zero value otherwise.
+
+### GetIsCommunitySetOk
+
+`func (o *SnmpTrap) GetIsCommunitySetOk() (*bool, bool)`
+
+GetIsCommunitySetOk returns a tuple with the IsCommunitySet field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsCommunitySet
+
+`func (o *SnmpTrap) SetIsCommunitySet(v bool)`
+
+SetIsCommunitySet sets IsCommunitySet field to given value.
+
+### HasIsCommunitySet
+
+`func (o *SnmpTrap) HasIsCommunitySet() bool`
+
+HasIsCommunitySet returns a boolean if a field has been set.
 
 ### GetPort
 

@@ -26,6 +26,7 @@ Name | Type | Description | Notes
 **PlatformType** | Pointer to **string** | The platform type that the chassis is a part of. | [optional] [readonly] 
 **ProductName** | Pointer to **string** | This field identifies the Product Name for the chassis enclosure. | [optional] [readonly] 
 **Sku** | Pointer to **string** | This field identifies the Stock Keeping Unit for the chassis enclosure. | [optional] [readonly] 
+**SlamLatch** | Pointer to [**NullableEquipmentSlamLatchInfo**](EquipmentSlamLatchInfo.md) |  | [optional] 
 **UserLabel** | Pointer to **string** | The user defined label assigned to the chassis. | [optional] 
 **Vid** | Pointer to **string** | This field identifies the Vendor ID for the chassis enclosure. | [optional] [readonly] 
 **AssignedLocation** | Pointer to [**NullableAssetGeoLocationRelationship**](AssetGeoLocationRelationship.md) |  | [optional] 
@@ -648,6 +649,41 @@ SetSku sets Sku field to given value.
 
 HasSku returns a boolean if a field has been set.
 
+### GetSlamLatch
+
+`func (o *EquipmentChassis) GetSlamLatch() EquipmentSlamLatchInfo`
+
+GetSlamLatch returns the SlamLatch field if non-nil, zero value otherwise.
+
+### GetSlamLatchOk
+
+`func (o *EquipmentChassis) GetSlamLatchOk() (*EquipmentSlamLatchInfo, bool)`
+
+GetSlamLatchOk returns a tuple with the SlamLatch field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSlamLatch
+
+`func (o *EquipmentChassis) SetSlamLatch(v EquipmentSlamLatchInfo)`
+
+SetSlamLatch sets SlamLatch field to given value.
+
+### HasSlamLatch
+
+`func (o *EquipmentChassis) HasSlamLatch() bool`
+
+HasSlamLatch returns a boolean if a field has been set.
+
+### SetSlamLatchNil
+
+`func (o *EquipmentChassis) SetSlamLatchNil(b bool)`
+
+ SetSlamLatchNil sets the value for SlamLatch to be an explicit nil
+
+### UnsetSlamLatch
+`func (o *EquipmentChassis) UnsetSlamLatch()`
+
+UnsetSlamLatch ensures that no value is present for SlamLatch, not even an explicit nil
 ### GetUserLabel
 
 `func (o *EquipmentChassis) GetUserLabel() string`

@@ -16,6 +16,7 @@ Name | Type | Description | Notes
 **FirmwareVersion** | Pointer to **string** | Version of the specified site. | [optional] 
 **InstallType** | Pointer to **string** | Fine-grained type DCNM either SAN or LAN. | [optional] 
 **IpAddress** | Pointer to **[]string** |  | [optional] 
+**LicenseTier** | Pointer to **string** | Returns the license configured for this fabric. | [optional] [readonly] 
 **Name** | Pointer to **string** | Name of the APIC / DCNM site onboarded. | [optional] 
 **NexusDashboard** | Pointer to **string** | Name of ND on which site has been onboarded. | [optional] 
 **Nodes** | Pointer to **int64** | Number of nodes the site contains. | [optional] 
@@ -24,6 +25,7 @@ Name | Type | Description | Notes
 **RecordType** | Pointer to **string** | Specifies whether Site object is DCNM or APIC or ND. | [optional] 
 **RedirectToServiceChain** | Pointer to **int64** | Count of service functions configured with use case Service Chain Redirection. | [optional] [readonly] 
 **ScheduledBackups** | Pointer to **bool** | Count of number of scheduled backups. | [optional] [readonly] 
+**SecurityGroupDeployedCount** | Pointer to **int64** | The number of Security Groups deployed on the NX-OS fabric. | [optional] [readonly] 
 **SecurityGroupsCount** | Pointer to **int64** | Count of total security groups. | [optional] [readonly] 
 **ServiceAsGateway** | Pointer to **int64** | Count of service functions configured with use case Service As Default Gateway. | [optional] [readonly] 
 **ServiceClustersCount** | Pointer to **int64** | Count of total Service Clusters. | [optional] [readonly] 
@@ -365,6 +367,31 @@ HasIpAddress returns a boolean if a field has been set.
 `func (o *NiatelemetrySiteInventory) UnsetIpAddress()`
 
 UnsetIpAddress ensures that no value is present for IpAddress, not even an explicit nil
+### GetLicenseTier
+
+`func (o *NiatelemetrySiteInventory) GetLicenseTier() string`
+
+GetLicenseTier returns the LicenseTier field if non-nil, zero value otherwise.
+
+### GetLicenseTierOk
+
+`func (o *NiatelemetrySiteInventory) GetLicenseTierOk() (*string, bool)`
+
+GetLicenseTierOk returns a tuple with the LicenseTier field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLicenseTier
+
+`func (o *NiatelemetrySiteInventory) SetLicenseTier(v string)`
+
+SetLicenseTier sets LicenseTier field to given value.
+
+### HasLicenseTier
+
+`func (o *NiatelemetrySiteInventory) HasLicenseTier() bool`
+
+HasLicenseTier returns a boolean if a field has been set.
+
 ### GetName
 
 `func (o *NiatelemetrySiteInventory) GetName() string`
@@ -564,6 +591,31 @@ SetScheduledBackups sets ScheduledBackups field to given value.
 `func (o *NiatelemetrySiteInventory) HasScheduledBackups() bool`
 
 HasScheduledBackups returns a boolean if a field has been set.
+
+### GetSecurityGroupDeployedCount
+
+`func (o *NiatelemetrySiteInventory) GetSecurityGroupDeployedCount() int64`
+
+GetSecurityGroupDeployedCount returns the SecurityGroupDeployedCount field if non-nil, zero value otherwise.
+
+### GetSecurityGroupDeployedCountOk
+
+`func (o *NiatelemetrySiteInventory) GetSecurityGroupDeployedCountOk() (*int64, bool)`
+
+GetSecurityGroupDeployedCountOk returns a tuple with the SecurityGroupDeployedCount field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSecurityGroupDeployedCount
+
+`func (o *NiatelemetrySiteInventory) SetSecurityGroupDeployedCount(v int64)`
+
+SetSecurityGroupDeployedCount sets SecurityGroupDeployedCount field to given value.
+
+### HasSecurityGroupDeployedCount
+
+`func (o *NiatelemetrySiteInventory) HasSecurityGroupDeployedCount() bool`
+
+HasSecurityGroupDeployedCount returns a boolean if a field has been set.
 
 ### GetSecurityGroupsCount
 

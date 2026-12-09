@@ -59,18 +59,6 @@ func Test_intersight_LicenseApiService(t *testing.T) {
 
 	})
 
-	t.Run("Test LicenseApiService CreateLicenseIwoLicenseCount", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		resp, httpRes, err := apiClient.LicenseApi.CreateLicenseIwoLicenseCount(context.Background()).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
 	t.Run("Test LicenseApiService CreateLicenseLicenseInfo", func(t *testing.T) {
 
 		t.Skip("skip test") // remove to run test
@@ -296,58 +284,6 @@ func Test_intersight_LicenseApiService(t *testing.T) {
 		t.Skip("skip test") // remove to run test
 
 		resp, httpRes, err := apiClient.LicenseApi.GetLicenseIncLicenseCountList(context.Background()).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test LicenseApiService GetLicenseIwoCustomerOpByMoid", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		var moid string
-
-		resp, httpRes, err := apiClient.LicenseApi.GetLicenseIwoCustomerOpByMoid(context.Background(), moid).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test LicenseApiService GetLicenseIwoCustomerOpList", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		resp, httpRes, err := apiClient.LicenseApi.GetLicenseIwoCustomerOpList(context.Background()).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test LicenseApiService GetLicenseIwoLicenseCountByMoid", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		var moid string
-
-		resp, httpRes, err := apiClient.LicenseApi.GetLicenseIwoLicenseCountByMoid(context.Background(), moid).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test LicenseApiService GetLicenseIwoLicenseCountList", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		resp, httpRes, err := apiClient.LicenseApi.GetLicenseIwoLicenseCountList(context.Background()).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
@@ -583,34 +519,6 @@ func Test_intersight_LicenseApiService(t *testing.T) {
 
 	})
 
-	t.Run("Test LicenseApiService PatchLicenseIwoCustomerOp", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		var moid string
-
-		resp, httpRes, err := apiClient.LicenseApi.PatchLicenseIwoCustomerOp(context.Background(), moid).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test LicenseApiService PatchLicenseIwoLicenseCount", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		var moid string
-
-		resp, httpRes, err := apiClient.LicenseApi.PatchLicenseIwoLicenseCount(context.Background(), moid).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
 	t.Run("Test LicenseApiService PatchLicenseLicenseInfo", func(t *testing.T) {
 
 		t.Skip("skip test") // remove to run test
@@ -758,34 +666,6 @@ func Test_intersight_LicenseApiService(t *testing.T) {
 		var moid string
 
 		resp, httpRes, err := apiClient.LicenseApi.UpdateLicenseIncLicenseCount(context.Background(), moid).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test LicenseApiService UpdateLicenseIwoCustomerOp", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		var moid string
-
-		resp, httpRes, err := apiClient.LicenseApi.UpdateLicenseIwoCustomerOp(context.Background(), moid).Execute()
-
-		require.Nil(t, err)
-		require.NotNil(t, resp)
-		assert.Equal(t, 200, httpRes.StatusCode)
-
-	})
-
-	t.Run("Test LicenseApiService UpdateLicenseIwoLicenseCount", func(t *testing.T) {
-
-		t.Skip("skip test") // remove to run test
-
-		var moid string
-
-		resp, httpRes, err := apiClient.LicenseApi.UpdateLicenseIwoLicenseCount(context.Background(), moid).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
